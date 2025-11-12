@@ -1,0 +1,335 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+*{
+    border: 0px;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+body{
+  font-family:"Dancing Script", cursive;
+  color:#111;
+}
+
+.kylie-header{
+  width:100%;
+  height:250px;
+  background:#fff;
+  border-bottom:1px solid #eee;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 32px;
+  gap:16px;
+  position:relative;
+}
+
+
+.left-menu{
+  display:flex;
+  gap:24px;
+}
+.left-menu a{
+  font-size:30px;
+  font-weight:600;
+  letter-spacing:1px;
+  color:#111;
+  text-decoration: none;
+}
+.left-menu a:hover{ opacity:.7; }
+
+.center-logo img{
+  height:250px;
+  object-fit:contain;
+}
+.right-block{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:flex-end;
+}
+
+
+.right-icons{
+  display:flex;
+  gap:20px;
+}
+.right-icons a{
+  font-size:22px;
+  color:#111;
+}
+.right-icons a:hover{ opacity:.7; }
+
+.social-icons{
+  display:flex;
+  gap:15px;
+}
+.social-icons a{
+  color:#000;
+  font-size:28px;
+  transition:.2s;
+}
+.social-icons a:hover{
+  transform:translateY(-3px);
+}
+
+
+.hamburger{
+  display:none;
+  background:none;
+  border:none;
+  font-size:28px;
+  cursor:pointer;
+}
+
+
+.mobile-menu{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  padding:30px 20px;
+
+  transform:translateY(-100%);
+  transition:.3s ease;
+
+  background:linear-gradient(180deg, rgba(142,142,255,0.95), rgba(233,242,255,0.95));
+  z-index:999;
+}
+.mobile-menu.open{
+  transform:translateY(0);
+}
+
+.mobile-menu nav{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  text-align:center;
+}
+.mobile-menu nav a{
+  color:#1f3c63;
+  font-size:22px;
+  font-weight:700;
+}
+
+.mobile-icons,
+.mobile-socials{
+  margin-top:20px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+}
+.mobile-icons a,
+.mobile-socials a{
+  font-size:24px;
+  color:#1f3c63;
+}
+
+.mobile-close{
+  position:absolute;
+  top:20px;
+  right:20px;
+  font-size:30px;
+  background:none;
+  border:none;
+  color:#1f3c63;
+}
+
+
+@media(max-width:800px){
+  .right-icons{ display:none; }
+  .center-logo img{ height:200px; }
+  .kylie-header{ height:200px; padding:0 18px; }
+  .hamburger{ display:block; }
+}
+
+@media(max-width:600px){
+  .left-menu{ display:none; }
+  .center-logo img{ height:160px; }
+  .search-box{ display:none; }
+  .social-icons{ display:none; }
+}
+
+@media(max-width:400px){
+  .kylie-header{ height:150px; }
+  .center-logo img{ height:120px; }
+}
+
+.venta-container {
+    width: 100%;
+    background-color: #eef3ff;
+    padding-top: 40px;
+    padding-bottom: 60px;
+    font-family: "Dancing Script", cursive;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.title-sec {
+    font-size: 50px;
+    color: #6a6aff;
+    padding-bottom: 20px;
+}
+
+.sub-sec {
+    font-size: 25px;
+    color: #000000;
+    width: 80%;
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+
+.productos-grid {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card-prod {
+    width: 300px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    object-fit: cover;
+}
+
+.card-prod img {
+    width: 200px;
+    height: 200px;
+    border-radius: 15px;
+    object-fit: contain;
+}
+
+.card-prod h3 {
+    font-size: 30px;
+    color: #7a7aff;
+    padding-top: 10px;
+}
+
+.card-prod p {
+    font-size: 20px;
+    color: #000000;
+    text-align: center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.btn-buy {
+    margin-top: 15px;
+    text-decoration: none;
+    background-color: #6f88ff;
+    color: white;
+    font-size: 22px;
+    padding: 10px 25px;
+    border-radius: 15px;
+}
+
+.btn-buy:hover {
+    background-color: #516dff;
+}
+footer{
+    width: 100%;
+    height: 250px;
+    background-color:#ffffff;
+
+}
+
+#logofoo{
+    width: 240px;
+    height: 240px;
+    position: absolute;
+    left: 50px;
+    top: 2350px;
+  
+    
+}
+
+#foo2{
+    width:280px ;
+    height: 200px ;
+    position: absolute;
+    left : 1050px;
+   top: 2380px;
+   font-family: "Dancing Script", cursive;
+  
+}
+#foo2 h2{
+    margin-left: 5px;
+    font-size: 30px;
+    margin-top: 15px;
+    color:#8e8eff;
+    font-family: "Dancing Script", cursive;
+  
+}
+#foo2 li{
+    margin-left: 5px;
+    font-size: 20px;
+    margin-top: 8px;
+    list-style: none;
+    color: rgb(0, 0, 0);
+font-family: "Dancing Script", cursive;
+  
+}
+#foo3{
+    width:280px ;
+    height: 200px ;
+    position: absolute;
+  left : 720px;
+ top: 2380px;
+}
+#foo3 h2{
+    margin-left: 5px;
+    font-size: 30px;
+    margin-top: 15px;
+    color: #8e8eff;
+    font-family: "Dancing Script", cursive;
+  
+}
+#foo3 li{
+    margin-left: 5px;
+    font-size: 20px;
+    margin-top: 8px;
+    list-style: none;
+    color: rgb(0, 0, 0);
+    font-family: "Dancing Script", cursive;
+  
+}
+#foo4{
+    width:280px ;
+    height: 200px ;
+    position: absolute;
+    left : 400px;
+    top: 2380px;
+
+}
+#foo4 h2{
+    margin-left: 10px;
+    font-size: 30px;
+    margin-top: 15px;
+    color:#8e8eff;
+    font-family: "Dancing Script", cursive;
+  
+}
+#foo4  li{
+    margin-left: 10px;
+    font-size: 20px;
+    margin-top: 8px;
+    list-style: none;
+    color: rgb(0, 0, 0);
+    font-family: "Dancing Script", cursive;
+  
+}

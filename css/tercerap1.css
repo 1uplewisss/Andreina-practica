@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+*{
+    border: 0px;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+
+body{
+  font-family:"Dancing Script", cursive;
+  color:#111;
+}
+
+.kylie-header{
+  width:100%;
+  height:250px;
+  background:#fff;
+  border-bottom:1px solid #eee;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 32px;
+  gap:16px;
+  position:relative;
+}
+
+
+.left-menu{
+  display:flex;
+  gap:24px;
+}
+.left-menu a{
+  font-size:30px;
+  font-weight:600;
+  letter-spacing:1px;
+  color:#111;
+  text-decoration: none;
+}
+.left-menu a:hover{ opacity:.7; }
+
+.center-logo img{
+  height:250px;
+  object-fit:contain;
+}
+.right-block{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:flex-end;
+}
+
+
+.right-icons{
+  display:flex;
+  gap:20px;
+}
+.right-icons a{
+  font-size:22px;
+  color:#111;
+}
+.right-icons a:hover{ opacity:.7; }
+
+.social-icons{
+  display:flex;
+  gap:15px;
+}
+.social-icons a{
+  color:#000;
+  font-size:28px;
+  transition:.2s;
+}
+.social-icons a:hover{
+  transform:translateY(-3px);
+}
+
+
+.hamburger{
+  display:none;
+  background:none;
+  border:none;
+  font-size:28px;
+  cursor:pointer;
+}
+
+
+.mobile-menu{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  padding:30px 20px;
+
+  transform:translateY(-100%);
+  transition:.3s ease;
+
+  background:linear-gradient(180deg, rgba(142,142,255,0.95), rgba(233,242,255,0.95));
+  z-index:999;
+}
+.mobile-menu.open{
+  transform:translateY(0);
+}
+
+.mobile-menu nav{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  text-align:center;
+}
+.mobile-menu nav a{
+  color:#1f3c63;
+  font-size:22px;
+  font-weight:700;
+}
+
+.mobile-icons,
+.mobile-socials{
+  margin-top:20px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+}
+.mobile-icons a,
+.mobile-socials a{
+  font-size:24px;
+  color:#1f3c63;
+}
+
+.mobile-close{
+  position:absolute;
+  top:20px;
+  right:20px;
+  font-size:30px;
+  background:none;
+  border:none;
+  color:#1f3c63;
+}
+
+
+@media(max-width:800px){
+  .right-icons{ display:none; }
+  .center-logo img{ height:200px; }
+  .kylie-header{ height:200px; padding:0 18px; }
+  .hamburger{ display:block; }
+}
+
+@media(max-width:600px){
+  .left-menu{ display:none; }
+  .center-logo img{ height:160px; }
+  .search-box{ display:none; }
+  .social-icons{ display:none; }
+}
+
+@media(max-width:400px){
+  .kylie-header{ height:150px; }
+  .center-logo img{ height:120px; }
+}
+#art1{
+  width: 100%;
+  height: 500px;
+   background-color: #8e8eff;;
+ 
+}
+#sect1{
+   background-image: url('../img/biki.jpg');
+  background-size: cover;
+  background-position: center;
+  width: 500px;
+  height: 440px;
+  border-radius: 30px;
+  position: absolute;
+  top: 280px;
+  left: 50px;
+
+}
+#h11{
+ text-align: justify;
+    font-size: 40px;
+    margin-top:5px;
+   font-family: "Dancing Script", cursive;
+   color: #ffffff;
+}
+#p11{
+      text-align: justify;
+    font-size: 28px;
+    margin-top: 30px;
+   font-family: "Dancing Script", cursive;
+     color: #ffffff;
+
+}
+
+#sect2{
+  width: 600px;
+  height: 440px;
+  border-radius: 20px;
+  position: absolute;
+  top: 280px;
+  left: 700px;
+ 
+}
+#sec2{
+      width:100%;
+      padding:36px 20px;
+      background: #bcbcbc;
+      display:flex;
+      justify-content:space-around;
+      gap:22px;
+      flex-wrap:wrap;
+      align-items:flex-start;
+}
+    .card-div {
+      width: 380px;
+      min-height:360px;
+      background-color:#8e8eff;
+      border-radius:15px;
+      padding:18px;
+      color:#fff;
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-start;
+      box-shadow: rgba(50,50,93,0.12) 0px 30px 60px -20px;
+}
+.card-div h1{ 
+    text-align:center; 
+    margin-bottom:12px; 
+    font-size:40px;
+    font-family: "Dancing Script", cursive;
+}
+.card-div p{ 
+    font-size:25px; 
+    line-height:1.4; 
+    text-align:center; 
+    font-family: "Dancing Script", cursive;
+}
+#s111{
+    width: 100%;
+    height: 400px;
+    background-color: #bcbcbc;
+}
+#dime{
+   width: 600px;
+   height: 300px;
+   position: absolute;
+   top: 1240px;
+   left: 170px;
+}
+#h1111{
+ text-align: justify;
+    font-size: 40px;
+    margin-top:5px;
+   font-family: "Dancing Script", cursive;
+   color: #ffffff;
+}
+#p1111{
+      text-align: justify;
+    font-size: 28px;
+    margin-top: 30px;
+   font-family: "Dancing Script", cursive;
+     color: #ffffff;
+
+}
+
+
+footer{
+    width: 100%;
+    height: 250px;
+    background-color:#ffffff;
+
+}
+
+#logofoo{
+    width: 240px;
+    height: 240px;
+    position: absolute;
+    left: 50px;
+    top: 1580px;
+  
+    
+}
+
+#foo2{
+    width:280px ;
+    height: 200px ;
+    position: absolute;
+    left : 1050px;
+   top: 1590px;
+   font-family: "Dancing Script", cursive;
+  
+}
+#foo2 h2{
+    margin-left: 5px;
+    font-size: 30px;
+    margin-top: 15px;
+    color:#8e8eff;
+    font-family: "Dancing Script", cursive;
+  
+}
+#foo2 li{
+    margin-left: 5px;
+    font-size: 20px;
+    margin-top: 8px;
+    list-style: none;
+    color: rgb(0, 0, 0);
+font-family: "Dancing Script", cursive;
+  
+}
+#foo3{
+    width:280px ;
+    height: 200px ;
+    position: absolute;
+  left : 720px;
+ top: 1590px;
+}
+#foo3 h2{
+    margin-left: 5px;
+    font-size: 30px;
+    margin-top: 15px;
+    color: #8e8eff;
+    font-family: "Dancing Script", cursive;
+  
+}
+#foo3 li{
+    margin-left: 5px;
+    font-size: 20px;
+    margin-top: 8px;
+    list-style: none;
+    color: rgb(0, 0, 0);
+    font-family: "Dancing Script", cursive;
+  
+}
+#foo4{
+    width:280px ;
+    height: 200px ;
+    position: absolute;
+    left : 400px;
+    top: 1590px;
+
+}
+#foo4 h2{
+    margin-left: 10px;
+    font-size: 30px;
+    margin-top: 15px;
+    color:#8e8eff;
+    font-family: "Dancing Script", cursive;
+  
+}
+#foo4  li{
+    margin-left: 10px;
+    font-size: 20px;
+    margin-top: 8px;
+    list-style: none;
+    color: rgb(0, 0, 0);
+    font-family: "Dancing Script", cursive;
+  
+}
